@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Broadway Repairing Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <style>
+        /* Services Page Hero */
+.services-hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: #ff6600;
+  color: white;
+  animation: fadeUp 1s ease-in-out;
+}
+.services-hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+/* Services Grid */
+.services-page {
+  padding: 60px 20px;
+  background: #fff;
+}
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.service-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.service-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+.service-card h3 {
+  color: #ff6600;
+  margin: 10px 0;
+}
+.service-card p {
+  color: #333;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.service-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 10px 20px rgba(255,102,0,0.3);
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+  .services-hero h2 {
+    font-size: 2rem;
+  }
+}
+
+    </style>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Broadway Repairing Shop</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Services Hero -->
+  <section class="services-hero">
+    <h2>Our Services</h2>
+    <p>Quality Mobile Repairing Solutions You Can Trust</p>
+  </section>
+
+  <!-- Services Grid -->
+  <section class="services-page">
+    <div class="services-grid">
+
+      <div class="service-card">
+        <img src="https://guide-images.cdn.ifixit.com/igi/SSSHufTqlhuQIpYZ.full" alt="Screen Repair">
+        <h3>Screen Replacement</h3>
+        <p>We replace broken or cracked screens with original quality parts.</p>
+      </div>
+
+      <div class="service-card">
+        <img src="https://mljjxqhpratf.i.optimole.com/w:800/h:800/q:100/f:best/https://www.mobile-experts.com.au/wp-content/uploads/2020/11/phone-battery-replacement.jpg" alt="Battery Replacement">
+        <h3>Battery Replacement</h3>
+        <p>Fast and reliable battery replacements for all mobile models.</p>
+      </div>
+
+      <div class="service-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5Vrsxz6VAFqNUjqINp01OGBlavuhjDjnyaw&s" alt="Water Damage Repair">
+        <h3>Water Damage Repair</h3>
+        <p>We restore mobiles affected by accidental water or liquid damage.</p>
+      </div>
+
+      <div class="service-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYtcFdDwVGdZ0fIah045-YUSKuBuEOC-ZSig&s" alt="Software Fix">
+        <h3>Software Fix</h3>
+        <p>From software crashes to updates, we ensure smooth performance.</p>
+      </div>
+
+      <div class="service-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn5Ob0ColKp1j7RZffOdq1dOwKs2TjnpDxDg&s" alt="Camera Repair">
+        <h3>Camera Repair</h3>
+        <p>We repair and replace faulty front and back cameras.</p>
+      </div>
+
+      <div class="service-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4vUG14RBVVIudjw01FZAzFx9Zf2CUhQ19BQ&s" alt="Charging Port">
+        <h3>Charging Port Repair</h3>
+        <p>We fix damaged charging ports for seamless charging.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Broadway Repairing Shop | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
